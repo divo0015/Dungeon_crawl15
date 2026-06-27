@@ -1,0 +1,122 @@
+{
+  "player": {
+    "name": "Divo",
+    "char_class": "Warrior",
+    "level": 2,
+    "health": 140,
+    "max_health": 140,
+    "attack": 16,
+    "defense": 5,
+    "gold": 10,
+    "xp": 30,
+    "inventory": []
+  },
+  "dungeon": [
+    [
+      {
+        "type": "start",
+        "visited": true,
+        "loot": null,
+        "enemy_alive": null
+      },
+      {
+        "type": "empty",
+        "visited": true,
+        "loot": null,
+        "enemy_alive": null
+      },
+      {
+        "type": "enemy",
+        "visited": true,
+        "loot": null,
+        "enemy_alive": false
+      },
+      {
+        "type": "empty",
+        "visited": true,
+        "loot": null,
+        "enemy_alive": null
+      }
+    ],
+    [
+      {
+        "type": "enemy",
+        "visited": false,
+        "loot": null,
+        "enemy_alive": true
+      },
+      {
+        "type": "empty",
+        "visited": false,
+        "loot": null,
+        "enemy_alive": null
+      },
+      {
+        "type": "empty",
+        "visited": false,
+        "loot": null,
+        "enemy_alive": null
+      },
+      {
+        "type": "enemy",
+        "visited": true,
+        "loot": null,
+        "enemy_alive": false
+      }
+    ],
+    [
+      {
+        "type": "enemy",
+        "visited": false,
+        "loot": null,
+        "enemy_alive": true
+      },
+      {
+        "type": "empty",
+        "visited": false,
+        "loot": null,
+        "enemy_alive": null
+      },
+      {
+        "type": "chest",
+        "visited": false,
+        "loot": null,
+        "enemy_alive": null
+      },
+      {
+        "type": "empty",
+        "visited": false,
+        "loot": null,
+        "enemy_alive": null
+      }
+    ],
+    [
+      {
+        "type": "empty",
+        "visited": false,
+        "loot": null,
+        "enemy_alive": null
+      },
+      {
+        "type": "empty",
+        "visited": false,
+        "loot": null,
+        "enemy_alive": null
+      },
+      {
+        "type": "empty",
+        "visited": false,
+        "loot": null,
+        "enemy_alive": null
+      },
+      {
+        "type": "boss",
+        "visited": false,
+        "loot": null,
+        "enemy_alive": true
+      }
+    ]
+  ],
+  "row": 1,
+  "col": 3
+}
